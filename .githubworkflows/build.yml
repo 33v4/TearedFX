@@ -1,0 +1,9 @@
+TearedFX/
+├── .github/
+│   └── workflows/
+│       └── build.yml  ← replace here
+├── Assets/
+├── Source/
+├── tests/
+├── CMakeLists.txt
+└── README.md
